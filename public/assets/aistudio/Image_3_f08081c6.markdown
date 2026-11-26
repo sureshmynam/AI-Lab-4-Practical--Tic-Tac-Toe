@@ -1,0 +1,231 @@
+---
+name: Cybernetic Heuristics Laboratory
+colors:
+  surface: '#0e1320'
+  surface-dim: '#0e1320'
+  surface-bright: '#343948'
+  surface-container-lowest: '#090e1b'
+  surface-container-low: '#161b29'
+  surface-container: '#1a1f2d'
+  surface-container-high: '#252a38'
+  surface-container-highest: '#303443'
+  on-surface: '#dee2f5'
+  on-surface-variant: '#c7c4d7'
+  inverse-surface: '#dee2f5'
+  inverse-on-surface: '#2b303e'
+  outline: '#908fa0'
+  outline-variant: '#464554'
+  surface-tint: '#c0c1ff'
+  primary: '#c0c1ff'
+  on-primary: '#1000a9'
+  primary-container: '#8083ff'
+  on-primary-container: '#0d0096'
+  inverse-primary: '#494bd6'
+  secondary: '#4cd7f6'
+  on-secondary: '#003640'
+  secondary-container: '#03b5d3'
+  on-secondary-container: '#00424e'
+  tertiary: '#ddb7ff'
+  on-tertiary: '#490080'
+  tertiary-container: '#b76dff'
+  on-tertiary-container: '#400071'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#e1e0ff'
+  primary-fixed-dim: '#c0c1ff'
+  on-primary-fixed: '#07006c'
+  on-primary-fixed-variant: '#2f2ebe'
+  secondary-fixed: '#acedff'
+  secondary-fixed-dim: '#4cd7f6'
+  on-secondary-fixed: '#001f26'
+  on-secondary-fixed-variant: '#004e5c'
+  tertiary-fixed: '#f0dbff'
+  tertiary-fixed-dim: '#ddb7ff'
+  on-tertiary-fixed: '#2c0051'
+  on-tertiary-fixed-variant: '#6900b3'
+  background: '#0e1320'
+  on-background: '#dee2f5'
+  surface-variant: '#303443'
+typography:
+  headline-xl:
+    fontFamily: Space Grotesk
+    fontSize: 48px
+    fontWeight: '700'
+    lineHeight: 56px
+    letterSpacing: -0.03em
+  headline-xl-mobile:
+    fontFamily: Space Grotesk
+    fontSize: 32px
+    fontWeight: '700'
+    lineHeight: 40px
+    letterSpacing: -0.02em
+  headline-lg:
+    fontFamily: Space Grotesk
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+    letterSpacing: -0.02em
+  headline-lg-mobile:
+    fontFamily: Space Grotesk
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+    letterSpacing: -0.01em
+  headline-md:
+    fontFamily: Space Grotesk
+    fontSize: 22px
+    fontWeight: '600'
+    lineHeight: 28px
+    letterSpacing: -0.01em
+  headline-sm:
+    fontFamily: Space Grotesk
+    fontSize: 18px
+    fontWeight: '500'
+    lineHeight: 24px
+    letterSpacing: 0em
+  body-lg:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 26px
+    letterSpacing: -0.01em
+  body-md:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 22px
+    letterSpacing: 0em
+  body-sm:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 18px
+    letterSpacing: 0.01em
+  code-lg:
+    fontFamily: JetBrains Mono
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 20px
+    letterSpacing: -0.02em
+  code-md:
+    fontFamily: JetBrains Mono
+    fontSize: 12px
+    fontWeight: '500'
+    lineHeight: 18px
+    letterSpacing: 0em
+  label-telemetry:
+    fontFamily: JetBrains Mono
+    fontSize: 11px
+    fontWeight: '600'
+    lineHeight: 14px
+    letterSpacing: 0.08em
+  label-caps:
+    fontFamily: Space Grotesk
+    fontSize: 10px
+    fontWeight: '700'
+    lineHeight: 12px
+    letterSpacing: 0.12em
+rounded:
+  sm: 0.125rem
+  DEFAULT: 0.25rem
+  md: 0.375rem
+  lg: 0.5rem
+  xl: 0.75rem
+  full: 9999px
+spacing:
+  gutter: 1.25rem
+  gutter-desktop: 1.5rem
+  margin: 1rem
+  margin-tablet: 2rem
+  margin-desktop: 3rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+---
+
+## Brand & Style
+This design system defines an advanced, research-grade competitive AI laboratory. Designed for algorithmic visualization, heuristic exploration, and interactive adversarial search (Minimax, Alpha-Beta Pruning, Monte Carlo Tree Search), the visual identity balances the rigor of academic computer science with the visceral atmosphere of a high-stakes esports telemetry dashboard.
+
+The aesthetic bridges **Cyberpunk Minimalism** and **Glassmorphic Sci-Fi Telemetry**:
+- **Atmosphere:** Deep void environments, translucent refractive surfaces, and localized bioluminescent photon emissions.
+- **Tone:** Analytical, precise, intellectual, and electrifying. Every visual token signals low-latency responsiveness and high computational density.
+- **Design Philosophy:** Dense data presented without visual noise. Surfaces act as polarized heads-up display (HUD) viewports rather than physical paper layers, using light emission and chromatic accents to direct attention across complex game trees and runtime heuristics.
+
+## Colors
+The palette leverages a dark-spectrum baseline layered with luminescent spectral highlights to map computational states and algorithmic decision pathways:
+
+- **Void Base Canvas (`#080D1A`, `#0B132B`):** The primary viewports and structural underlays simulate an infinite deep-space backdrop, reducing eye fatigue during intensive algorithmic analysis.
+- **Electric Indigo (`#6366F1`) & Cyber Cyan (`#06B6D4`):** Serve as primary vectors for interactive triggers, search frontier highlights, active heuristic depth indicators, and focused nodes.
+- **Neon Purple / Violet (`#A855F7`):** Marks transposition tables, depth layers, and secondary minimax evaluation tiers.
+- **State Semantics:**
+  - **Optimal Trajectory (`#10B981`):** High-saturation emerald green designating optimal moves, winning branches, alpha improvements, and maximum utility terminal nodes.
+  - **Pruned / Severed Branch (`#F43F5E`):** Pure crimson-rose used for alpha-beta cutoff lines, invalid state boundaries, catastrophic evaluation warnings, and sub-optimal search pruning.
+  - **Telemetry Neutral Substrates:** `#111A2E` for glass cards, `#1E293B` for structural frames, and `#94A3B8` for sub-textual data readings.
+
+## Typography
+The typography leverages a tri-font hierarchy to strictly delineate strategic context, prose instruction, and computational telemetry:
+
+1. **Space Grotesk (Display & Section Headers):** Geometric proportions with modified retro-futuristic glyphs that convey technological forwardness without sacrificing legibility.
+2. **Inter (Instructional & Pedagogical Copy):** Neutral, highly readable grotesque sans designed for dense academic descriptions, mathematical proofs, and scenario explanations.
+3. **JetBrains Mono (System Telemetry & Math Notations):** Monospaced utility font applied to node IDs, static evaluation values ($V = \infty$), alpha/beta bounds ($\alpha \ge \beta$), search depth trackers, memory consumption gauges, and execution speed metrics ($ms$). Always styled with tabular figures enabled.
+
+## Layout & Spacing
+The layout model employs a responsive, fluid 12-column telemetry grid configured to accommodate complex dual-pane configurations (algorithm tree visualization on the primary canvas, game state board and node inspector on the secondary panel).
+
+- **Grid Architecture:** 
+  - **Desktop (1200px+):** Dynamic split-dock. Canvas tree occupies an adjustable 7 or 8 columns; real-time memory and heuristics inspector claims the remaining 4 or 5 columns. Section margins set to `margin-desktop` with gutters at `gutter-desktop`.
+  - **Tablet (768px - 1199px):** Stacked responsive view with full-width game canvas and a tabbed heuristic telemetry drawer. Gutters scale to `gutter`, outer bounds use `margin-tablet`.
+  - **Mobile (< 768px):** Single-column stacked mode. Complex visual trees transform into virtualized collapsible step-tracers. Edge containment follows `margin`.
+- **Rhythm & Gaps:** Component padding and internal node clusters strictly follow an 8-point harmonic rhythm. Micro metrics leverage `space-xs` and `space-sm`, interactive blocks use `space-md`, and primary analytical card partitions maintain `space-lg` to prevent dense numeric fields from feeling suffocated.
+
+## Elevation & Depth
+Elevation is expressed not through cast drop-shadows, but through **light transmission, optic refraction, and edge luminosity**:
+
+- **Layer 0 (Canvas Base):** Deep, absorbent obsidian (`#080D1A`), optionally overlaid with a 32px CSS radial grid line pattern (`rgba(99, 102, 241, 0.04)`).
+- **Layer 1 (Card Substrates & Terminal Viewports):** Semi-translucent dark navy (`rgba(17, 26, 46, 0.75)`) utilizing a `12px` to `16px` backdrop-filter blur.
+- **Luminescent Outlines:** Surfaces are bounded by a hairline `1px` border (`rgba(99, 102, 241, 0.2)`). During state elevation or active selection, the border shifts to Cyber Cyan (`rgba(6, 182, 212, 0.6)`) coupled with a low-spread outer glow (`box-shadow: 0 0 16px -2px rgba(6, 182, 212, 0.25)`).
+- **Layer 2 (Overlays, Floating Inspectors, & Tree Modals):** Pure frosted glass (`rgba(11, 19, 43, 0.88)` with `24px` backdrop blur) bordered by an electric glow highlight (`rgba(168, 85, 247, 0.35)`), casting a hyper-diffused ambient shadow (`0 20px 40px -15px rgba(0, 0, 0, 0.8)`).
+- **Tree Connections (SVG Paths):** Default branches are rendered as faint optical threads (`rgba(148, 163, 184, 0.2)`). Active traversal strokes glow cyan; pruned vectors are visually severed with dashed crimson strokes and fading alpha gradients.
+
+## Shapes
+A controlled, technical roundedness (`roundedness: 1`) governs the system. Crisp geometric precision dominates the aesthetic, reflecting laboratory instrumentation rather than casual consumer apps:
+
+- **Panels & Telemetry Cards:** Standard radius of `0.25rem` (4px) with select primary dashboard panels stepping up to `0.5rem` (8px). Corners remain tight to maximize visual efficiency and technical density.
+- **Tree Nodes:**
+  - **Maximizing Nodes:** Upward-pointing equilateral micro-chamfered triangles or rounded squares.
+  - **Minimizing Nodes:** Downward-pointing equilateral micro-chamfered triangles or circular variants.
+  - **Terminal Leaf Nodes:** Strict 4px rounded rectangles with mono-spaced utility values centered.
+- **Interactive Badges & Algorithm Step Pills:** Retain slight rounded caps (`rounded-lg: 0.5rem`) without collapsing into full pill bubbles, keeping the silhouette grounded and purposeful.
+
+## Components
+
+### Buttons & Algorithm Step Triggers
+- **Primary Action (Run / Step Forward):** Filled with solid Electric Indigo (`#6366F1`) or gradient blend to Cyber Cyan (`#06B6D4`), typed in `label-telemetry` (uppercase), featuring a subtle inner light glow and sharp 4px corners. Hover state activates an outer cyan luminescence (`0 0 12px rgba(6, 182, 212, 0.4)`).
+- **Secondary / Debug Actions (Step Back, Reset):** Surface layer of dark navy glass with `1px solid rgba(99, 102, 241, 0.25)`, text in high-contrast neutral slate (`#E2E8F0`).
+- **Pruning Emergency Cutoff (Halt Search):** Outlined with Crimson Rose (`#F43F5E`) paired with a dynamic ambient pulse on active thread interrupt.
+
+### Visual Game Tree Nodes
+- **Active Node:** 36x36px frame bounded by a dual-ring glow. Interior contains the current Minimax heuristic score evaluated via `label-telemetry`.
+- **Optimal Trajectory Path:** Node borders and connector strokes transition to Emerald Green (`#10B981`) with continuous stroke dash-array animation during playout visualization.
+- **Pruned Branch Group:** Low-opacity (`opacity: 0.35`) containment zone with red diagonal strike overlays and Crimson-Rose badge: `PRUNED: α >= β`.
+
+### Telemetry Chips & Heuristic Metric Indicators
+- High-density pills built with `space-xs` vertical and `space-sm` horizontal padding.
+- JetBrains Mono label showing key-value metric tuples: `DEPTH: 06`, `NODES: 14,290`, `CUTOFFS: 82%`.
+- Colored status dot (4px circle) positioned left-of-text displaying real-time engine activity (idle, evaluating, branch pruning).
+
+### Interactive Tabs & Mode Selectors
+- Flat horizontal dock with bottom hairline indicators. 
+- Inactive tabs display slate text (`#64748B`). Active tabs emit Cyan light (`#06B6D4`) with a localized bottom highlight bar and soft upward linear gradient glow (`rgba(6, 182, 212, 0.1)`).
+
+### Input Controls & Dynamic Evaluation Sliders
+- **Range Sliders (Depth, Simulation Speed):** 4px thin tracking lines in dark slate (`#1E293B`) with glowing Cyber Cyan progress fills and a square metallic/cyan thumb button that expands slightly on drag.
+- **Code & Tree Search Fields:** Dark recessed input boxes (`#0B132B`) with inset borders, blinking neon cyan carats, and JetBrains Mono inputs.
+
+### Telemetry Cards & Heuristic Inspection Glass
+- Composed of `#111A2E` glassmorphic backplates with `1px` gradient border tracks (Indigo down to dark transparent navy).
+- Header bar includes a terminal title bar, node ID, and micro action icons (minimize, zoom, isolate subtree).

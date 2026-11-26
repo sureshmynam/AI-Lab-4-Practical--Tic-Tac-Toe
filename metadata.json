@@ -1,0 +1,6 @@
+{
+  "name": "AI Game Arena – Minimax & Alpha-Beta Pruning",
+  "description": "An interactive educational AI laboratory for exploring Minimax and Alpha-Beta Pruning across Tic-Tac-Toe, Connect Four, Nim, and a live game-tree visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
